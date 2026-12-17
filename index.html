@@ -1320,6 +1320,12 @@
             ['Daga', 'WEAPON_DAGGER'],
             ['Hacha', 'WEAPON_HATCHET']
           ]
+        },
+        {
+          label: 'Tácticas',
+          items: [
+            ['Granada de gas', 'WEAPON_SMOKEGRENADE']
+          ]
         }
       ];
 
@@ -1741,7 +1747,7 @@
                     <small>${g.items.length}</small>
                   </div>
                   <div class="guide-item-grid">
-                    ${(g.previewLimit ? [['Pistol 9mm', 'WEAPON_PISTOL'], ['MP5', 'WEAPON_SMG']] : g.items).map(([name, code]) => {
+                    ${(g.previewLimit ? [['Pistol 9mm', 'WEAPON_PISTOL'], ['MP5', 'WEAPON_SMG'], ['Granada de gas', 'WEAPON_SMOKEGRENADE']] : g.items).map(([name, code]) => {
                       const qtyClean = (quickItemQty || '1').trim() || '1';
                       const rawCmd = sec.itemPrefix ? sec.itemPrefix.replace('{code}', code) : code;
                       const copyCmd = formatCmd(rawCmd.replace('{qty}', qtyClean));
