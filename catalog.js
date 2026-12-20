@@ -262,7 +262,7 @@ window.IMPERIO_CATALOG = [
         "name": "Trineo Volador (Navidad)",
         "category": "Especial",
         "commands": [
-          "/car trineovolador"
+          "/car did_christsleigh"
         ],
         "img": "./Imperio RP – Tienda_files/trineo_volador.webp"
       },
