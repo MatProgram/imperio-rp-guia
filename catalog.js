@@ -1351,6 +1351,132 @@ window.IMPERIO_CATALOG = [
           "/quitararma <id> chancla"
         ],
         "img": "./Imperio RP – Tienda_files/chancla.gif"
+      },
+      {
+        "name": "Cartera Rosa",
+        "category": "Arma Custom",
+        "commands": [
+          "/addarma <id> WEAPON_PURSE",
+          "/quitararma <id> WEAPON_PURSE"
+        ],
+        "img": "./Imperio RP – Tienda_files/WEAPON_PURSE.png"
+      },
+      {
+        "name": "Guitarra Azul",
+        "category": "Arma Custom",
+        "commands": [
+          "/addarma <id> WEAPON_GUITAR_BAT",
+          "/quitararma <id> WEAPON_GUITAR_BAT"
+        ],
+        "img": "./Imperio RP – Tienda_files/WEAPON_GUITAR_BAT.png"
+      },
+      {
+        "name": "Espada Mariposa",
+        "category": "Arma Custom",
+        "commands": [
+          "/addarma <id> WEAPON_BUTTERFLYSWORD",
+          "/quitararma <id> WEAPON_BUTTERFLYSWORD"
+        ],
+        "img": "./Imperio RP – Tienda_files/WEAPON_BUTTERFLYSWORD.png"
+      },
+      {
+        "name": "Banana Bat",
+        "category": "Arma Custom",
+        "commands": [
+          "/addarma <id> WEAPON_BANABAT",
+          "/quitararma <id> WEAPON_BANABAT"
+        ],
+        "img": "./Imperio RP – Tienda_files/WEAPON_BANABAT.png"
+      },
+      {
+        "name": "Cuchillo RAM",
+        "category": "Arma Custom",
+        "commands": [
+          "/addarma <id> WEAPON_RAM_KNIFE",
+          "/quitararma <id> WEAPON_RAM_KNIFE"
+        ],
+        "img": "./Imperio RP – Tienda_files/WEAPON_RAM_KNIFE.png"
+      },
+      {
+        "name": "Cuchillo Hueso",
+        "category": "Arma Custom",
+        "commands": [
+          "/addarma <id> WEAPON_BONE_KNIFE",
+          "/quitararma <id> WEAPON_BONE_KNIFE"
+        ],
+        "img": "./Imperio RP – Tienda_files/WEAPON_BONE_KNIFE.png"
+      },
+      {
+        "name": "Espada Fire Flame",
+        "category": "Arma Custom",
+        "commands": [
+          "/addarma <id> WEAPON_FIREFLAME",
+          "/quitararma <id> WEAPON_FIREFLAME"
+        ],
+        "img": "./Imperio RP – Tienda_files/WEAPON_FIREFLAME.png"
+      },
+      {
+        "name": "Jeringa Biohazard",
+        "category": "Arma Custom",
+        "commands": [
+          "/addarma <id> WEAPON_HIVNEEDLE",
+          "/quitararma <id> WEAPON_HIVNEEDLE"
+        ],
+        "img": "./Imperio RP – Tienda_files/WEAPON_HIVNEEDLE.png"
+      },
+      {
+        "name": "Escudo Marabunta",
+        "category": "Arma Custom",
+        "commands": [
+          "/addarma <id> WEAPON_MARSHIELD",
+          "/quitararma <id> WEAPON_MARSHIELD"
+        ],
+        "img": "./Imperio RP – Tienda_files/WEAPON_MARSHIELD.png"
+      },
+      {
+        "name": "Lápiz",
+        "category": "Arma Custom",
+        "commands": [
+          "/addarma <id> WEAPON_PENCILDS",
+          "/quitararma <id> WEAPON_PENCILDS"
+        ],
+        "img": "./Imperio RP – Tienda_files/WEAPON_PENCILDS.png"
+      },
+      {
+        "name": "Motosierra",
+        "category": "Arma Custom",
+        "commands": [
+          "/addarma <id> WEAPON_CHAINSAW",
+          "/quitararma <id> WEAPON_CHAINSAW"
+        ],
+        "img": "./Imperio RP – Tienda_files/WEAPON_CHAINSAW.png"
+      },
+      {
+        "name": "GK17 Halloween",
+        "category": "Arma Custom",
+        "commands": [
+          "/addarma <id> WEAPON_GK17_HALLOWEEN",
+          "/quitararma <id> WEAPON_GK17_HALLOWEEN"
+        ],
+        "img": "./Imperio RP – Tienda_files/WEAPON_GK17_HALLOWEEN.gif"
+      },
+      {
+        "name": "GK17 Supernova",
+        "category": "Arma Custom",
+        "commands": [
+          "/addarma <id> WEAPON_GK17_SUPERNOVA",
+          "/quitararma <id> WEAPON_GK17_SUPERNOVA"
+        ],
+        "img": "./Imperio RP – Tienda_files/WEAPON_GK17_SUPERNOVA.gif"
+      },
+      {
+        "name": "Infiel 1",
+        "category": "Arma Custom",
+        "commands": [
+          "/addarma <id> WEAPON_TACTICALAXE_DEADLYCUDDLE",
+          "/quitararma <id> WEAPON_TACTICALAXE_DEADLYCUDDLE"
+        ],
+        "img": "./Imperio RP – Tienda_files/WEAPON_TACTICALAXE_DEADLYCUDDLE.png"
       }
     ]
   },
