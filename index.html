@@ -1601,7 +1601,12 @@
           title: 'Métodos de pago',
           wide: true,
           payments: [
-            { title: 'MERCADOPAGO', lines: ['Alias: imperial-role', 'CBU: 0000003100044549602840', 'A nombre de Maria Belen Osores'], copyValues: ['imperial-role', '0000003100044549602840'] },
+            {
+              title: 'MERCADOPAGO',
+              lines: ['Alias: imperial-role', 'CBU: 0000003100044549602840', 'A nombre de Maria Belen Osores'],
+              copyValues: ['imperial-role', '0000003100044549602840'],
+              copyMessage: '💳 Datos de pago ・ Imperio RP\n\nAlias: imperial-role\nCBU: 0000003100044549602840\nTitular: Maria Belen Osores\n\nPor favor, enviá el comprobante una vez realizada la transferencia.'
+            },
             { title: 'PREX', lines: ['Cuenta: 34106377', 'Rocío Ibáñez'], copyValues: ['34106377'] },
             { title: 'PAYPAL', lines: ['Donar por PayPal (tienda oficial)'], link: 'https://tienda.imperiorp.net' }
           ]
@@ -1814,6 +1819,7 @@
                   <strong>${escapeHtml(p.title)}</strong>
                   ${p.lines.map(l => `<span>${escapeHtml(l)}</span>`).join('')}
                   ${(p.copyValues || []).map(v => `<button type="button" class="guide-code-chip" data-copy-chip="${escapeHtml(v)}">Copiar ${escapeHtml(v)}</button>`).join('')}
+                  ${p.copyMessage ? `<button type="button" class="guide-code-chip" data-copy-chip="${escapeHtml(p.copyMessage)}">Copiar mensaje completo</button>` : ''}
                   ${p.link ? `<a class="guide-link" href="${escapeHtml(p.link)}" target="_blank" rel="noopener noreferrer">Abrir tienda ↗</a>` : ''}
                 </div>
               `).join('')}
