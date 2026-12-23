@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Guía de Comandos High Staff ・ By: Kuni</title>
+  <title>Guía de Comandos High Staff</title>
   <style>
     :root {
       color-scheme: dark;
@@ -1071,7 +1071,7 @@
         <button type="button" class="mobile-toggle" id="mobileToggle" aria-label="Abrir menú">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
         </button>
-        <h1>Guía de Comandos High Staff ・ By: Kuni</h1>
+        <h1>Guía de Comandos High Staff</h1>
       </header>
 
       <main id="catalogRoot"></main>
@@ -1428,10 +1428,11 @@
           title: 'Autos',
           commands: [
             { cmd: '/darauto <id> PATENTE SPAWN', desc: 'Dar auto · patente de ejemplo: VEH434' },
+            { cmd: '/darautovip', desc: 'Dar los autos del VIP si no se entregaron automáticamente' },
             { cmd: '/ruletaadmin <id>', desc: 'Dar ruletas VIP' },
             { cmd: '/eliminargrua', desc: 'Pasar grúa' }
           ],
-          note: 'Los spawns de Toy Cars, Blindados y Addons están en sus pestañas visuales con foto.'
+          note: 'Los spawns de Toy Cars, Blindados y Addons están en sus pestañas visuales con foto. · Autos addon para facciones: no se abonan como addon normal; que pasen el archivo para que lo metan.'
         },
         {
           num: '05',
@@ -1446,7 +1447,8 @@
             { cmd: '/reiniciarmision ID_TRABAJO', desc: 'Reiniciar misión' },
             { cmd: '/cancelarmision', desc: 'Cancelar misión de mafia' },
             { cmd: '/darpts ID_TRABAJO CANTIDAD', desc: 'Dar puntos de mafia' },
-            { cmd: '/sacarpts ID_TRABAJO CANTIDAD', desc: 'Sacar puntos de mafia' }
+            { cmd: '/sacarpts ID_TRABAJO CANTIDAD', desc: 'Sacar puntos de mafia' },
+            { cmd: '/sacarptsranking', desc: 'Sacar puntos de ranking · solo cosas graves o aprovecharse de un sistema (montos chicos: 500 / 1000)' }
           ],
           steps: [
             '<strong>ID del trabajo:</strong> es el nombre para poder givear la mafia.',
@@ -1455,7 +1457,9 @@
             '<strong>Ícono del mapa:</strong> en Blips de FiveM bajan hasta <em>Blip colors</em> y eligen el mismo que el color hex.',
             '<strong>Gestión de rangos:</strong> tocan el <kbd>+</kbd> y sí o sí los enumeran; la etiqueta es el nombre que quieran. Al final marcan el tilde para darle dueño.',
             '<strong>Tipo de facción:</strong> se usa el de mafia.',
-            '<strong>Gestión de vehículos:</strong> tocan el <kbd>+</kbd>; en modelo ponen el spawn y en nombre en menú cómo quieren que salga el auto.'
+            '<strong>Gestión de vehículos:</strong> tocan el <kbd>+</kbd>; en modelo ponen el spawn y en nombre en menú cómo quieren que salga el auto.',
+            '<strong>Renovación y fechas:</strong> siempre que se renueve una mafia o se le agreguen días, anotarlo en el ticket de mafias y mover el ticket. Para saber cuándo abonó o vence, fijarse cuándo fue creado el ticket.',
+            '<strong>Puntos de lavado:</strong> sí o sí tienen que tener mafia (se configura dentro de su mafia). Si ya tienen uno y compran otro (ej. +15 millones / 1 lavado), se suma al existente y se reinicia la duración a 30 días.'
           ],
           exampleBox: {
             caption: 'Una vez hechos estos pasos, en Gestión de vehículos cargar lo siguiente:',
@@ -1464,6 +1468,7 @@
               { label: 'Nombre en menú', value: 'helicoptero' }
             ]
           },
+          note: 'Ropa de mafia: 1 cambio gratis por mes (al renovar la mafia o si nunca la cambiaron); ropa secundaria $ 5.000. · Mafias permanentes viejas: ya no se reclaman; solo si les quedó el ticket abierto se les da una LV.1 mensual.',
           links: [
             { label: 'Blips y colores (docs.fivem.net)', url: 'https://docs.fivem.net/docs/game-references/blips' }
           ]
@@ -1478,7 +1483,10 @@
           ],
           steps: [
             '<kbd>G</kbd> para crear la casa y después <kbd>F</kbd> para cancelar el garaje.',
-            'Se elige el interior, se va al final del menú y se toca <strong>DONE</strong>.'
+            'Se elige el interior, se va al final del menú y se toca <strong>DONE</strong>.',
+            '<strong>Mover una casa:</strong> verificar que la casa vieja esté vacía antes de moverla.',
+            'Crear la casa nueva y subirla con capturas al canal de registro (<code>951136907365085234</code>).',
+            'Dejar registro con formato: <code>**Borrar casa:** x, y, z, h</code> (para que la borren) y <code>**Casa dada:** x, y, z, h</code> + capturas.'
           ]
         },
         {
@@ -1521,7 +1529,8 @@
           commands: [
             { cmd: '/extradmin', desc: 'Abre un menú' },
             { cmd: 'stop ptelevision', desc: 'Consola F8 → Parar la televisión' }
-          ]
+          ],
+          note: 'Nombres trolls: sí se cambian. · Moderación: no banear por multicuentas. · Crasheos: revisar el motivo de desconexión.'
         },
         {
           num: '11',
@@ -1618,11 +1627,17 @@
           prices: [
             ['Reactivar mafia', '$ 6.000'],
             ['Traspaso de PJ', '$ 10.000'],
+            ['Traspaso de cuenta', '$ 20.000'],
+            ['Cambio de arma de tradeos', '$ 18.000'],
             ['Pagar warn', '$ 2.000'],
             ['Pagar strike', '$ 5.000'],
             ['Traspaso de sede de mafia', '$ 5.000'],
-            ['Mapeo mensual de mafia', '$ 10.000']
+            ['Mover sede de lugar', '$ 7.000'],
+            ['Mapeo mensual de mafia', '$ 10.000'],
+            ['Mapeo de sede (meter uno nuevo)', '$ 25.000'],
+            ['Ropa secundaria de mafia', '$ 5.000']
           ],
+          note: 'Mapeos sede: las sedes nivel 2 y 3 incluyen uno que sea vanilla o ya esté puesto en el server sin costo. · Ropa de mafia: 1 cambio gratis por mes (al renovar o si nunca la cambiaron).',
           links: [
             { label: 'Tienda oficial (tienda.imperiorp.net)', url: 'https://tienda.imperiorp.net' }
           ]
