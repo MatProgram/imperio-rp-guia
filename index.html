@@ -1641,6 +1641,33 @@
           links: [
             { label: 'Tienda oficial (tienda.imperiorp.net)', url: 'https://tienda.imperiorp.net' }
           ]
+        },
+        {
+          num: '19',
+          id: 'g-ck',
+          title: 'CK (Character Kill)',
+          wide: true,
+          steps: [
+            '<strong>Consultar tipo de CK:</strong> preguntar qué tipo de CK quieren realizar (ej. de civil a civil).',
+            '<strong>Pedir la plantilla completa:</strong> Foto del DNI, Propiedad (Casa o Motel), 1 Vehículo (patente visible), Trabajo legal, Número de teléfono (rol clipeado), Motivo e Información personal del personaje.',
+            '<strong>Revisar el motivo y el rol previo:</strong> chequear que la razón esté bien explayada y que el rol para conseguir el número esté bien hecho (uso correcto de <code>/do</code> y <code>/me</code>, y que realmente pase el número).',
+            '<strong>Aprobar:</strong> una vez validado todo, confirmar en el ticket: <em>"Aprobado, ya podés hacer el rol del CK, lo tenés que clipear y mandarlo por acá"</em>.',
+            '<strong>Luego de recibir el clip del CK:</strong> banear al jugador con motivo <code>a la espera de ck</code> y avisar para que le borren todo.',
+            '<strong>Cierre:</strong> se lo desbanea recién cuando ya se le haya borrado todo.'
+          ],
+          exampleBox: {
+            caption: 'Plantilla para CK de civil a civil:',
+            fields: [
+              { label: 'DNI', value: 'Foto del DNI' },
+              { label: 'Propiedad', value: 'Casa o Motel' },
+              { label: 'Vehículo', value: '1 vehículo (patente visible)' },
+              { label: 'Trabajo', value: 'Trabajo legal' },
+              { label: 'Teléfono', value: 'Número (rol clipeado)' },
+              { label: 'Motivo', value: 'Traición, estafa, molestar, robo, etc.' },
+              { label: 'Extra', value: 'Información personal del personaje' }
+            ]
+          },
+          note: 'Tip para el rol del número: cuando le da el celular, usar /do CUAL SERÍA SU NÚMERO DE TELÉFONO? y luego /do DIRIA LA VERDAD? (no se puede mentir por /do).'
         }
       ];
 
